@@ -1,28 +1,28 @@
 class Ejson < Formula
   desc "Small library to manage encrypted secrets using asymmetric encryption"
   homepage "https://github.com/Shopify/ejson"
-  version "1.5.4"
+  version "1.7.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Shopify/ejson/releases/download/v#{version}/ejson_#{version}_darwin_arm64.tar.gz"
-      sha256 "3fd3de884d448b4c42a368f0bef0fa1a639be3e971c0a6154dd2fdaac3d65e0a"
+      sha256 "ae57f766c4b89e357f13955d71e45ad7fd4936e02b8802ce6b2cc50605f077dd"
     end
     on_intel do
       url "https://github.com/Shopify/ejson/releases/download/v#{version}/ejson_#{version}_darwin_amd64.tar.gz"
-      sha256 "5ad5921b4045cd89a1f5f5f93c6d0016f0cb486154dd172d84ec9231370615cb"
+      sha256 "f21143429b11f11a7c645f5faac6f7dba9c61a4c578c0034ccea05478289f5b2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Shopify/ejson/releases/download/v#{version}/ejson_#{version}_linux_arm64.tar.gz"
-      sha256 "b991dbfaeb7e5db63ee9ad05a998e4c501e0f154bae63a45d5df141ba1847b44"
+      sha256 "9bdd80330d03fd47c36154d6dde03a48d2db5bfab44d1d31bf6c1417d84270e1"
     end
     on_intel do
       url "https://github.com/Shopify/ejson/releases/download/v#{version}/ejson_#{version}_linux_amd64.tar.gz"
-      sha256 "2bb8300cf4f3cd41f56493e4277d2321eaab4f08208a5046e1b62a05337c3aee"
+      sha256 "e8d6bd147369f6c1340fb1b8ca8161cfde8a29533aed00b991f5f5a203fcb04c"
     end
   end
 
