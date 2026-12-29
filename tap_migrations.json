@@ -1,0 +1,6 @@
+{
+  "ejson": "homebrew/core",
+  "libgda": "homebrew/core",
+  "toxiproxy": "homebrew/core",
+  "yarn": "homebrew/core"
+}
